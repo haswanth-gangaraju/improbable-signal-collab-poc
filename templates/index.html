@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Improbable Signal Collaboration POC</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+</head>
+<body>
+  <main class="layout">
+    <header>
+      <h1>Signal Collaboration Board</h1>
+      <p>POC for multi-team operational visibility and fast incident coordination.</p>
+    </header>
+
+    <section>
+      <ul id="channel-list" class="channel-list"></ul>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
